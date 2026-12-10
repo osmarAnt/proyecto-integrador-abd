@@ -13,4 +13,3 @@ El archivo `.bak` no se incluye directamente en el repositorio Git debido a que 
 ## Diagrama
 
 - **Archivo incluido:** ![diagrama](adventureworks2008_schema.gif)
-
