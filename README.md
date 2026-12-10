@@ -144,7 +144,7 @@ El documento integrador oficial en `06_entrega_final/reporte-final.pdf` incluye:
 - **Entorno de despliegue:** SQL Server 2022 (`mcr.microsoft.com/mssql/server:2022-latest`) sobre Docker Engine en Arch Linux, puerto TCP `1434`.
   - Ruta de datos: `/var/opt/mssql/data/`
   - Ruta de respaldos: `/var/opt/mssql/backups/` (mapeada a `~/sql_backups_aw` en el anfitrión)
-- **Enlace público de descarga del ZIP final:** `https://drive.google.com/drive/folders/1rn2j27uMT8vK2_UaPbUc96o5Sx3S9psd?usp=drive_link`
+- **Enlace público de descarga del ZIP final:** https://drive.google.com/drive/folders/1rn2j27uMT8vK2_UaPbUc96o5Sx3S9psd?usp=drive_link
 
 ### Orden de ejecución para despliegue desde cero
 
